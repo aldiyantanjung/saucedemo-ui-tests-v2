@@ -1,4 +1,6 @@
-# saucedemo-ui-tests
+# SauceDemo UI Tests v2
+
+Clean refactor of the SauceDemo Playwright suite. Same 19-test coverage as v1, with components/utils, demo mode, smoke/negative/e2e markers, HTML reports/traces, and CI. 18 passed, 1 documented xfail.
 
 [![UI tests](https://github.com/aldiyantanjung/saucedemo-ui-tests/actions/workflows/ui-tests.yml/badge.svg)](https://github.com/aldiyantanjung/saucedemo-ui-tests/actions/workflows/ui-tests.yml)
 
@@ -51,6 +53,12 @@ trace with `playwright show-trace test-results/<folder>/trace.zip`.
 - Prices are compared as `Decimal`, not float.
 - Page objects click and read. Assertions stay in the tests.
 - GitHub Actions runs the suite on every push, see `.github/workflows/ui-tests.yml`.
+
+## What changed from v1
+
+- v1: flat page objects, simple layout, and the recorded demo video.
+- v2: components/utils, demo mode, smoke/negative/e2e markers, HTML reports/traces, and CI.
+- Same 19-test coverage: 18 passed, 1 documented xfail for the SauceDemo `problem_user` image bug.
 
 ## Demo mode
 
