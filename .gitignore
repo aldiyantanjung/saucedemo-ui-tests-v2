@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+test-results/
+reports/
+*.webm
+*.mp4
+
+!saucedemo-demo-v2.mp4
