@@ -46,10 +46,6 @@ pytest --headed --slowmo 300   # watch it run
 The HTML report is in `reports/report.html`. Failed tests keep a screenshot and a trace, open a
 trace with `playwright show-trace test-results/<folder>/trace.zip`.
 
-## Demo video
-
-The repository includes `saucedemo-demo-v2.mp4` (8 seconds) and the same demo on the portfolio site: [Watch the v2 demo](https://aldiyantanjung.github.io/?video=v2).
-
 ## Notes
 
 - Locators use SauceDemo's `data-test` attributes and roles, no XPath.
